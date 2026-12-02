@@ -27,7 +27,9 @@ Personal MV3 extension for Edge. WXT + React 19 + StyleX + zod. TypeScript only.
 - Every extension page must import `src/ui/kit.tsx` (it imports `shared.css`). StyleX appends its CSS to that shared chunk; a page that skips it renders unstyled. See `cssInjectionTarget` in `wxt.config.ts`.
 - The overlay shadow root is `closed` in production and `open` only in `--mode e2e` so tests can click it.
 - Behaviour values come from `docs/SPEC.md`. Change the spec with the code.
-- Art comes from `scripts/gen-assets.ts` (Kie, Nano Banana 2). The key is never bundled.
+- Art comes from `scripts/gen-assets.ts` and README banners from `scripts/gen-banner.ts` (Kie, Nano Banana 2, client in `scripts/lib/kie.ts`). The key is never bundled. It lives in Infisical project `jondoescoding` (env dev, path /) as `KIE_CODEX`: `infisical run --projectId b65d568f-f672-4cc7-b748-573f06719d69 --env dev --path / -- bun scripts/gen-banner.ts`.
+- Product name is **Second Thought** (renamed from only-one-sec to avoid the one sec trademark). Store listing title: "Second Thought: Mindful Pause for Websites". Publisher: NightShade AI. Privacy policy: https://nightshadeai.vercel.app/second-thought-privacy (source in the `nightshade-ai` repo, `frontend/src/about/policies.tsx`).
+- Store assets (screenshots 1280×800, promo tiles) are built by `scripts/store-assets.ts` into `store/`.
 
 ## Verify
 

@@ -125,7 +125,10 @@ async function download({ url, path }: { url: string; path: string }): Promise<B
 async function writeIcons(source: Buffer): Promise<void> {
   await mkdir(join(ROOT, "public", "icon"), { recursive: true });
   // The model pads the icon with a white margin; trim it so the rounded square fills the icon.
-  const trimmed = await sharp(source).trim({ threshold: 40 }).png().toBuffer();
+  const cut = await sharp(source).trim({ threshold: 40 }).resize(1024, 1024, { fit: "fill" }).png().toBuffer();
+  // Then mask the rounded-square corners to transparent so no white shows on dark toolbars.
+  const mask = Buffer.from(`<svg width="1024" height="1024"><rect width="1024" height="1024" rx="200" fill="#fff"/></svg>`);
+  const trimmed = await sharp(cut).ensureAlpha().composite([{ input: mask, blend: "dest-in" }]).png().toBuffer();
   for (const size of [16, 32, 48, 96, 128]) {
     await sharp(trimmed).resize(size, size).png().toFile(join(ROOT, "public", "icon", `${size}.png`));
   }

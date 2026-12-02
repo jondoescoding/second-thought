@@ -7,7 +7,8 @@ export default defineConfig({
   manifest: {
     name: "Second Thought",
     short_name: "Second Thought",
-    description: "A mindful pause before distracting websites.",
+    description: "A mindful pause before distracting websites: breathing interventions, re-interventions, schedules and strict blocks.",
+    homepage_url: "https://github.com/jondoescoding/second-thought",
     permissions: ["storage", "tabs", "alarms", "favicon"],
     host_permissions: ["<all_urls>"],
     web_accessible_resources: [{ resources: ["_favicon/*", "art/*"], matches: ["<all_urls>"] }],
