@@ -1,10 +1,10 @@
 # Behaviour spec
 
-What only-one-sec does, and the reference behaviour it matches. The reference was read from the official one sec browser extension 1.4.2 (MV3), installed in Edge, with REA (`rea-agents analyze-javascript-application`) and a prettified read of its bundle. Only behaviour, timings and option values were taken. No code, text blocks, images or brand assets were copied.
+What Second Thought does, and the reference behaviour it matches. The reference was read from the official one sec browser extension 1.4.2 (MV3), installed in Edge, with REA (`rea-agents analyze-javascript-application`) and a prettified read of its bundle. Only behaviour, timings and option values were taken. No code, text blocks, images or brand assets were copied.
 
 ## Architecture of the reference (and of ours)
 
-| Part | Reference | only-one-sec |
+| Part | Reference | Second Thought |
 | --- | --- | --- |
 | Permissions | storage, tabs, alarms, `<all_urls>` | same + `favicon` (local favicon cache instead of a network favicon service) |
 | Intervention UI | Content script at `document_start`, React in a closed shadow root | Same (WXT `createShadowRootUi`) |

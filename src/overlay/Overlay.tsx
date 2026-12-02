@@ -81,10 +81,10 @@ export function Overlay({ register, onVisibleChange }: { register: (handle: Over
 
   if (!visible) return null;
   return (
-    <div {...stylex.props(o.root)} role="dialog" aria-modal="true" aria-label="only-one-sec">
+    <div {...stylex.props(o.root)} role="dialog" aria-modal="true" aria-label="Second Thought">
       <div {...stylex.props(o.brand)}>
         <img src={browser.runtime.getURL("/art/logo.png")} alt="" width={22} height={22} {...stylex.props(o.logo)} />
-        only-one-sec
+        Second Thought
       </div>
       <div {...stylex.props(o.stage)} key={state.kind}>
         <Screen state={state} dispatch={dispatch} />

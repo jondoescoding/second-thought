@@ -53,16 +53,16 @@ function Popup(): React.JSX.Element {
       <div {...stylex.props(s.head)}>
         <Mascot size={64} mood="heureux" />
         <div>
-          <div {...stylex.props(s.title)}>only-one-sec</div>
+          <div {...stylex.props(s.title)}>Second Thought</div>
           <div {...stylex.props(s.sub)}>{saved > 0 ? `You have saved ${formatDuration(saved)} in total.` : "Every pause counts."}</div>
         </div>
       </div>
       {current.kind === "addable" ? (
         <Button kind="primary" full onClick={() => void add(current.host)}>
-          Add {nameForHost(current.host)} to only-one-sec
+          Add {nameForHost(current.host)} to Second Thought
         </Button>
       ) : null}
-      {current.kind === "configured" ? <div {...stylex.props(s.note)}>{current.name} is interrupted by only-one-sec.</div> : null}
+      {current.kind === "configured" ? <div {...stylex.props(s.note)}>{current.name} is interrupted by Second Thought.</div> : null}
       <Button kind="secondary" full onClick={openDashboard}>
         Open dashboard
       </Button>

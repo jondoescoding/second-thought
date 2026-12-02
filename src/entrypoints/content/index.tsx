@@ -35,7 +35,7 @@ export default defineContentScript({
     let visible = false;
 
     const ui = await createShadowRootUi<Root>(ctx, {
-      name: "only-one-sec-overlay",
+      name: "second-thought-overlay",
       // Inline host with no size: the overlay's own fixed root covers the page only while it renders.
       position: "inline",
       anchor: "html",

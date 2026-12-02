@@ -5,13 +5,13 @@ export default defineConfig({
   srcDir: "src",
   modules: ["@wxt-dev/module-react"],
   manifest: {
-    name: "only-one-sec",
-    short_name: "only-one-sec",
+    name: "Second Thought",
+    short_name: "Second Thought",
     description: "A mindful pause before distracting websites.",
     permissions: ["storage", "tabs", "alarms", "favicon"],
     host_permissions: ["<all_urls>"],
     web_accessible_resources: [{ resources: ["_favicon/*", "art/*"], matches: ["<all_urls>"] }],
-    action: { default_title: "only-one-sec" },
+    action: { default_title: "Second Thought" },
   },
   vite: () => ({
     plugins: [

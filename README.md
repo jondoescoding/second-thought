@@ -1,4 +1,4 @@
-# only-one-sec
+# Second Thought
 
 A personal browser extension (Edge / Chrome, MV3) that puts a mindful pause in front of distracting websites. Feature-matched to the one sec browser extension, with every Pro feature on, our own design, art and mascot.
 

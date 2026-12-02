@@ -230,7 +230,7 @@ function Stat({ label, value, hint }: { label: string; value: string; hint?: str
 }
 
 function WeekChart({ weeks }: { weeks: readonly { weekStart: number; attempts: number; prevented: number }[] }): React.JSX.Element {
-  if (weeks.length === 0) return <p {...stylex.props(s.muted)}>After using only-one-sec on this website a bit longer, you will see how your usage changes over time.</p>;
+  if (weeks.length === 0) return <p {...stylex.props(s.muted)}>After using Second Thought on this website a bit longer, you will see how your usage changes over time.</p>;
   const max = Math.max(1, ...weeks.map((w) => w.attempts));
   return (
     <div {...stylex.props(s.chart)}>

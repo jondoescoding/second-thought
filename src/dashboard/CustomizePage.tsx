@@ -72,7 +72,7 @@ export function CustomizePage(): React.JSX.Element {
 
       {!privateAllowed && !dismissed ? (
         <Callout title="Disabled in InPrivate mode" icon={<IconPrivate />} onDismiss={() => void setDismissed(true)}>
-          Enable only-one-sec to work in InPrivate mode. Open Edge’s extension settings, find only-one-sec, and enable “Allow in InPrivate”.
+          Enable Second Thought to work in InPrivate mode. Open Edge’s extension settings, find Second Thought, and enable “Allow in InPrivate”.
         </Callout>
       ) : null}
 
@@ -99,7 +99,7 @@ export function CustomizePage(): React.JSX.Element {
           );
         })}
       </Card>
-      <p {...stylex.props(s.footnote)}>You can select as many interventions as you like. Every time you open a target website, only-one-sec randomly picks one of the selected interventions.</p>
+      <p {...stylex.props(s.footnote)}>You can select as many interventions as you like. Every time you open a target website, Second Thought randomly picks one of the selected interventions.</p>
 
       <SectionLabel>Intervention options</SectionLabel>
       <Card>

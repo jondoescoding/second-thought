@@ -81,7 +81,7 @@ async function getStorage({ sw, area, key }: { sw: Worker; area: "sync" | "local
   return sw.evaluate(`chrome.storage.${area}.get(${JSON.stringify(key)}).then((r) => r[${JSON.stringify(key)}])`);
 }
 
-const overlay = (page: Page) => page.locator("only-one-sec-overlay");
+const overlay = (page: Page) => page.locator("second-thought-overlay");
 
 async function openTarget(ctx: BrowserContext): Promise<Page> {
   const page = await ctx.newPage();

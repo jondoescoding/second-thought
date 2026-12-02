@@ -1,8 +1,8 @@
 {
-  "name": "only-one-sec",
+  "name": "second-thought",
   "description": "Personal browser extension that adds a mindful pause before distracting websites.",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "wxt",

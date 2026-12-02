@@ -216,7 +216,7 @@ function SuggestModal({ host, onClose }: { host: Host; onClose: () => void }): R
         </>
       }
     >
-      <span>Visiting {name} will now be interrupted by only-one-sec. Customize specific settings below.</span>
+      <span>Visiting {name} will now be interrupted by Second Thought. Customize specific settings below.</span>
       <Row label="Intervention timing">
         <Select label="Intervention timing" value={timing} options={TIMING_OPTIONS} onChange={setTiming} />
       </Row>

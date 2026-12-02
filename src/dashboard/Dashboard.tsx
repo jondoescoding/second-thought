@@ -72,7 +72,7 @@ export function Dashboard(): React.JSX.Element {
       <header {...stylex.props(s.header)}>
         <a href="#/overview" {...stylex.props(s.brand)}>
           <img src={browser.runtime.getURL("/art/logo.png")} alt="" width={30} height={30} {...stylex.props(s.logo)} />
-          only-one-sec
+          Second Thought
         </a>
         <nav {...stylex.props(s.nav)} aria-label="Sections">
           {TABS.map((tab) => (

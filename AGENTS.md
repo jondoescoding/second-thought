@@ -1,4 +1,4 @@
-# only-one-sec — agent notes
+# Second Thought — agent notes
 
 Personal MV3 extension for Edge. WXT + React 19 + StyleX + zod. TypeScript only.
 

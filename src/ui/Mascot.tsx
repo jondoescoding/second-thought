@@ -1,5 +1,5 @@
 /**
- * The only-one-sec mascot: a React renderer for the vendored bloub engine (MIT, src/vendor/bloub).
+ * The Second Thought mascot: a React renderer for the vendored bloub engine (MIT, src/vendor/bloub).
  * Our own look: pebble body, tangerine colour, curious resting face.
  */
 import { useEffect, useId, useMemo, useRef, useState } from "react";
@@ -62,7 +62,7 @@ export function Mascot({ size, state = "idle", mood = "curieux", paper = "#1c1c1
   const VB = DEMI_VIEWBOX;
   const ink = MASCOT_INK;
   return (
-    <svg width={size} height={size} viewBox={`${-VB} ${-VB} ${VB * 2} ${VB * 2}`} role="img" aria-label="only-one-sec mascot">
+    <svg width={size} height={size} viewBox={`${-VB} ${-VB} ${VB * 2} ${VB * 2}`} role="img" aria-label="Second Thought mascot">
       <defs>
         <mask id={maskId} maskUnits="userSpaceOnUse" x={-VB} y={-VB} width={VB * 2} height={VB * 2}>
           <path d={frame.bodyPath} fill="#fff" />
