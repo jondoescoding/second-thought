@@ -80,7 +80,7 @@ You reach for the feed without deciding to. Blockers that slam a wall get uninst
 
 ## Install
 
-**From the stores:** Chrome Web Store and Microsoft Edge Add-ons (links added once the listings are live).
+**From the stores:** [Chrome Web Store](https://chromewebstore.google.com/detail/gaonejephoefngjnelmmnlohhnlbbihp) (in review, the link works once it is approved) · Microsoft Edge Add-ons (coming soon). Until then, use the [latest release](https://github.com/jondoescoding/second-thought/releases/latest) zip.
 
 **From source:**
 

@@ -2,7 +2,24 @@
 
 Everything to upload is in this folder and in `.output/second-thought-1.0.0-chrome.zip` (rebuild with `bun run zip`). Copy text from `listing.md`.
 
-Why this is manual: Chromium blocks every extension (including OpenCode browse) from the Chrome Web Store pages, and both stores need the account owner to register and accept the developer terms.
+## Status
+
+| Store | Item | Status |
+| --- | --- | --- |
+| Chrome Web Store | `gaonejephoefngjnelmmnlohhnlbbihp`, publisher nightshadeai (53925371+jondoescoding@users.noreply.github.com) | Submitted 2026-12-02, pending review, auto-publish on approval |
+| Edge Add-ons | not created yet | Needs a personal Microsoft account enrolled in the Edge program |
+
+## How the agent drives the Chrome dashboard
+
+Chromium blocks every extension, including OpenCode browse, from Web Store pages. The dashboard can still be driven from outside the browser with **agent-desktop** (Windows UI Automation). It worked end to end for the first submission:
+
+- `agent-desktop list-windows --app msedge` → window id; `find --window-id <id> --role <role> --name <label>` → ref.
+- Text fields: `set-value '<ref>' '<text>'` (delivered_verified). Checkboxes: `check`.
+- Dropdowns: `click` the combobox, `find --role option --name <value>`, then `click` the option (`select` does not work on these).
+- Uploads: `click` the “Drop image here” / “Select file” button. A Windows **Open** dialog appears as its own msedge window. `set-value` its “File name:” textfield, then `click` the **Open** button that sits directly under the dialog window (the other two “Open” matches are combobox arrows).
+- Quote refs in PowerShell (`'@s…:e1'`).
+
+Both stores need the account owner to register and accept the developer terms once.
 
 ## Chrome Web Store (about 10 minutes, $5 once)
 
