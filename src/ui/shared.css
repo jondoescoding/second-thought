@@ -1,0 +1,7 @@
+/* Shared stylesheet for every extension page. StyleX appends its generated rules to this file's output (see wxt.config.ts). */
+html,
+body {
+  margin: 0;
+  background: #1c1c1e;
+  color-scheme: dark;
+}

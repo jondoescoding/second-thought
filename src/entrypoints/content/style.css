@@ -1,0 +1,4 @@
+/* Shadow-root reset: nothing from the host page leaks into the overlay. StyleX appends its rules after this. */
+:host {
+  all: initial !important;
+}
